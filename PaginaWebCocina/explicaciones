@@ -1,0 +1,18 @@
+/* La imatge ha d’estar decorada amb border o box-shadow. Amb comentaris haureu d’explicar com funciona.
+
+Este estilo añade un borde o una sombra a la imagen para mejorar su apariencia visual. 
+
+- "border" crea un contorno sólido alrededor de la imagen con el grosor, estilo y color que indiquemos. 
+- "box-shadow" genera una sombra alrededor de la imagen que puede tener desplazamiento horizontal y vertical, difuminado y color personalizado. 
+Ambos efectos se pueden combinar para darle profundidad o resaltar la imagen dentro de la página.*/
+
+
+/* Para cambiar el tipo de texto de las letra utilizamos esta etiqueta  "font-family" aqui eligimos el tipo de tipografia que queremos para el tipo de texto. */
+
+
+
+/* Haureu de buscar com funciona estilar amb l’etiqueta . Amb comentaris explicar com funciona. 
+
+En CSS, el punto . delante de un nombre indica una clase. Esto significa que todos los elementos con class="mi-clase" tendrán el color rojo. 
+
+Y en HTML Podemos añadir un estilo interno para destacar algunos elementos, por ejemplo, hacer que los títulos de recetas tengan un borde colorido y un fondo suave. También añadimos comentarios explicativos dentro del <style>:*/
